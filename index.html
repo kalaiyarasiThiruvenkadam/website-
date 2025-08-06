@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalai</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="" class="logo">
+                <ul id="sidemenu">
+                    <li><a href="#header"> Home</a></li>
+                    <li><a href="#about"> About</a></li>
+                    <li><a href="#services"> Services</a></li>
+                    <li><a href="#portfolio"> Portfolio</a></li>
+                    <li><a href="#contact"> Contact</a></li>
+                    <i class="fa-solid fa-times" onclick="closemenu()"></i>
+                </ul>
+                <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+                <p> Software Developer</p>
+                <h1> Hi, I'm<span> Kalai </span></h1>
+            </div>
+        </div>
+    </div>
+
+    <!--------------------About---------------------->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p> Magic words are phrases used in fantasy fiction or by stage magicians. Frequently such words
+                        are presented as being part of a divine, adamic, or other secret or empowered language.
+                        Certain comic book heroes use magic words to activate their powers. Magic words are also
+                        used as Easter eggs or cheats in computer games, other software, and operating systems. (For
+                        example, the words xyzzy, plugh, and plover were magic words in the classic computer
+                        adventure game Colossal Cave Adventure. Please is colloquially referred to as the "magic
+                        word".)</p>
+
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')"> Skills</p>
+                        <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                        <p class="tab-links" onclick="opentab('education')"> Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+
+                            <li><span>Full Stack</span><br> Designing web/App interfaces</li>
+                            <li><span> web development</span><br> web app developmant</li>
+                            <li><span> App development</span><br> Building Andriod/ios apps</li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents active-tab" id="experience">
+                        <ul>
+
+                            <li><span>2025 - current</span><br> Software developing </li>
+                            <li><span> 2024 - 2025</span><br>Team lead at starApps </li>
+                            <li><span> 2025</span><br> Internship at VEI Technologys</li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents active-tab" id="education">
+                        <ul>
+
+                            <li><span>2023</span><br> Designing web/App interfaces</li>
+                            <li><span> 2023</span><br> BCA from SCAC Tindivanam </li>
+                            <li><span> 2025</span><br> MCA from APEC Melmaruvathur </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+<!----------------Services--------------------->
+    <div id="Services">
+        <div class="container">
+            <h1 class="sub-title">My Services</h1>
+            <div class="services-list">
+                <div>
+                    <i class="fa-brands fa-github"></i>
+                    <h2>Web Design</h2>
+                    <p>From the list above, lets choose “illustration” as our rhetorical purpose. Well walk through a
+                        5-step process for building a paragraph that illustrates a point in an argument. For each step
+                        there is an explanation and example. Our example paragraph will be about human misconceptions of
+                        piranhas.</p>
+                    <a href="#"> Learn more</a>
+                </div>
+
+                <div>
+                    <i class="fa-brands fa-bluesky"></i>
+                    <h2>Full stack</h2>
+                    <p>From the list above, lets choose “illustration” as our rhetorical purpose. Well walk through a
+                        5-step process for building a paragraph that illustrates a point in an argument. For each step
+                        there is an explanation and example. Our example paragraph will be about human misconceptions of
+                        piranhas.</p>
+                    <a href="#"> Learn more</a>
+                </div>
+
+                <div>
+                    <i class="fa-brands fa-kickstarter"></i>
+                    <h2>App Design</h2>
+                    <p>From the list above, lets choose “illustration” as our rhetorical purpose. Well walk through a
+                        5-step process for building a paragraph that illustrates a point in an argument. For each step
+                        there is an explanation and example. Our example paragraph will be about human misconceptions of
+                        piranhas.</p>
+                    <a href="#"> Learn more</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--------------------------------portfolio---------------->
+    <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">My Work</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="image/soft-1.jpg">
+                    <div class="layer">
+                        <h3>Social Media App</h3>
+                        <p>The app connects you to the talented people around the world.Download it from play store.</p>
+                        <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+
+
+                <div class="work">
+                    <img src="image/soft-2.jpg">
+                    <div class="layer">
+                        <h3>Music App</h3>
+                        <p>The app connects you to the talented people around the world.Download it from play store.</p>
+                        <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="image/soft-3.jpg">
+                    <div class="layer">
+                        <h3> Online Shopping App</h3>
+                        <p>The app connects you to the talented people around the world.Download it from play store.</p>
+                        <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="btn">See more</a>
+        </div>
+    </div>
+
+
+
+
+
+
+
+    <!--------------contact---------------------------------->
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <p><i class="fa-solid fa-paper-plane"></i> contact@example.com</p>
+                    <p><i class="fa-solid fa-phone"></i>9629575561</p>
+                    <div class="social-icons">
+                        <a href="https://github.com/levinunnink/html-form-to-google-sheet" ><i class="fa-brands fa-square-github"></i></a>
+                        <a href="kalai.mistry"><i class="fa-brands fa-square-instagram"></i></a>
+                        <a href=""><i class="fa-brands fa-linkedin"></i></a>
+                        <a href=""><i class="fa-brands fa-twitter"></i></a>
+                        </div>
+                    <a href="image/my-cv.pdf" download class="btn btn2">Download CV</a>
+                </div>
+                <div class="contact-right">
+
+                    <form name="submit-to-google-sheet">
+                        <input type="text" name="Name" placeholder="your name" required>
+                        <input type="email" name="Email" placeholder="your email" required>
+                        <textarea name="Message" rows="6" placeholder="ysour Message"></textarea>
+                        <button type="submit" class="btn btn2">Submit</button>
+                    </form>
+                    <span id="msg"></span>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>copyright @ Kalai. Made with <i class="fa-solid fa-heart"></i>by Easy Learn</p>
+        </div>
+    </div>
+
+
+
+
+
+    <script>
+
+        var tablink = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+    
+        function opentab(tabname) {
+            for (tablink of tablinks) {
+                tablink.classList.remove("active-link");
+            }
+            for (tabcontent of tabcontents) {
+                tabcontent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+    
+    </script>
+    
+
+
+    <script>
+         var sidemenu = document.getElementById("sidemenu");
+
+         function openmenu(){
+            sidemenu.style.right = "0";
+         }
+         function closemenu(){
+            sidemenu.style.right = "-200px";
+         }
+
+    </script>
+
+<script>
+    const scriptURL = 'https://script.google.com/macros/s/AKfycbwcUwwgUdoF0s17CqpnqAkakFUwgBdsA9kFzE_gJTwVrASBHbsQar4HpbeI6k4U4nPx/exec'
+    const form = document.forms['submit-to-google-sheet']
+    const msg = document.getElementById("msg")
+  
+    form.addEventListener('submit', e => {
+      e.preventDefault()
+      fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+        .then(response => {
+            msg.innerHTML = "Message sent successfully"
+            setTimeout(function(){
+                msg.innerHTML = ""
+            },5000)
+            form.reset()
+
+        })
+        .catch(error => console.error('Error!', error.message))
+    })
+  </script>
+
+</body>
+
+</html>
